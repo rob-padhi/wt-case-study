@@ -1,0 +1,6 @@
+@import 'tailwindcss' source(none);
+@source '../**/*.{js,ts,jsx,tsx}';
+/* Raw Figma imports are not rendered by the site; skip them to keep CSS small. */
+@source not '../imports';
+
+@import 'tw-animate-css';
