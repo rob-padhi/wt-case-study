@@ -1,0 +1,14 @@
+{
+  "title": "We Think -> UX Case Study",
+  "description": "Create professional UX case studies with structured outlines and wireframes, featuring industry-standard templates for designers and researchers.",
+  "robots": {
+    "index": false
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
